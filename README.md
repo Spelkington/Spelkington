@@ -16,18 +16,18 @@ I'm Spencer — welcome to the page!
 I try to make a habit of publishing interesting/helpful notes from my Obsidian vault. If you read one and want to chat more about it, [reach out!](https://blog.chaoticgood.computer/contact)
 
 <!-- BLOG-POST-LIST:START -->
-- **[Data Contracts &lpar;Herror &amp; Wider&rpar;](https://blog.chaoticgood.computer/content/annotations/highlights/martinfowler.com/Data-Contracts)**: Thoughts on the Simon Herrer &amp; Arif Wider post about ODCS, *Data Contracts*
-  - **Tags**: [`#flowthru`](https://blog.chaoticgood.computer/tags/flowthru/), [`#data`](https://blog.chaoticgood.computer/tags/data/), [`#web`](https://blog.chaoticgood.computer/tags/web/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/)
+- **[AI cyberattacks will be good for software engineers](https://blog.chaoticgood.computer/content/annotations/highlights/seangoedecke.com/AI-cyberattacks-will-be-good-for-software-engineers)**: &lpar;2 min read&rpar;
+  - **Tags**: [`#web`](https://blog.chaoticgood.computer/tags/web/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/), [`#reading`](https://blog.chaoticgood.computer/tags/reading/)
 
-- **[Procedure &amp; Practical Action](https://blog.chaoticgood.computer/content/annotations/practical-action)**: Brief notes on the paper &quot;Office Procedure as Practical Action&quot;, a 1983 XEROX study on modeling work as procedures.
-  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#papers`](https://blog.chaoticgood.computer/tags/papers/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/)
+- **[PMI ACP: 2026-11-28_17-43-57](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-28_17-43-57_L4_Meetings)**: I think the most important bit out of this is going to be on the daily coordination meetings &lpar;standups&rpar;.
+  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 
-- **[Fortune Telling and Speculative Design](https://blog.chaoticgood.computer/content/annotations/highlights/maggieappleton.com/Fortune-Telling-and-Speculative-Design)**: Annotations on Appleton&#39;s post about design engineering and futures speculation.
-  - **Tags**: [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/), [`#web`](https://blog.chaoticgood.computer/tags/web/), [`#reading`](https://blog.chaoticgood.computer/tags/reading/)
+- **[PMI ACP: 2026-11-28_17-53-02](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-28_17-53-02_Agile_L5)**: Well, at least we’re getting realistic. The prior radar chart certainly helps with this.
+  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 
-- **[Working with Designers](https://blog.chaoticgood.computer/content/annotations/highlights/seangoedecke.com/Working-with-designers)**: Brief notes on Sean Goedecke&#39;s &quot;Working with Designers&quot;
-  - **Tags**: [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/), [`#web`](https://blog.chaoticgood.computer/tags/web/)
+- **[PMI ACP: 2026-11-28_18-40-02](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-28_18-40-02_L6)**: Hell yeah, I’m loving a chapter that fully sounds like some cult shit.
+  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 
-- **[Is AI a Silver Bullet?](https://blog.chaoticgood.computer/content/no-silver-bullet-1986)**: A set of annotations on the seminal computation and project management paper, No Silver Bullet, by Frederick Brooks &lpar;1986&rpar;
-  - **Tags**: [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#ai`](https://blog.chaoticgood.computer/tags/ai/), [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#papers`](https://blog.chaoticgood.computer/tags/papers/)
+- **[PMI ACP: 2026-11-27_13-51-45](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-27_13-51-45_Agile_Notes_L1)**: Intangible products
+  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 <!-- BLOG-POST-LIST:END -->
