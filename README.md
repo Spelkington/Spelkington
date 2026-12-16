@@ -17,17 +17,17 @@ I try to make a habit of publishing interesting/helpful notes from my Obsidian v
 
 <!-- BLOG-POST-LIST:START -->
 - **[AI cyberattacks will be good for software engineers](https://blog.chaoticgood.computer/content/annotations/highlights/seangoedecke.com/AI-cyberattacks-will-be-good-for-software-engineers)**: &lpar;2 min read&rpar;
-  - **Tags**: [`#web`](https://blog.chaoticgood.computer/tags/web/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/), [`#reading`](https://blog.chaoticgood.computer/tags/reading/)
+  - **Tags**: [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#ai`](https://blog.chaoticgood.computer/tags/ai/), [`#web`](https://blog.chaoticgood.computer/tags/web/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/)
 
-- **[PMI ACP: 2026-11-28_17-43-57](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-28_17-43-57_L4_Meetings)**: I think the most important bit out of this is going to be on the daily coordination meetings &lpar;standups&rpar;.
+- **[PMI ACP: Continuous Improvements](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-43-472_Agile_U5L1M5)**: Cycle time: time started to time ended for a task. Lead time: time requested to time delivered.
   - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 
-- **[PMI ACP: 2026-11-28_17-53-02](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-28_17-53-02_Agile_L5)**: Well, at least we’re getting realistic. The prior radar chart certainly helps with this.
+- **[PMI ACP: Feedback &amp; Demos](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-22-09_Agile_U5L1M1)**: Don’t expect the customer to know what they need. Frequent iteration is required in order to course correct, rather than locking in bad answers &amp; re-doing them.
   - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 
-- **[PMI ACP: 2026-11-28_18-40-02](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-28_18-40-02_L6)**: Hell yeah, I’m loving a chapter that fully sounds like some cult shit.
+- **[PMI ACP: Identifying Waste &amp; Bottlenecks](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-43-472_Agile_U5L1M4)**: Value-added time: time during a process where necessary and useful work is being undertaken
   - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 
-- **[PMI ACP: 2026-11-27_13-51-45](https://blog.chaoticgood.computer/content/notes/scratch/2026-11-27_13-51-45_Agile_Notes_L1)**: Intangible products
+- **[PMI ACP: Impediments &amp; Risk](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-41-29_Agile_U5L1M3)**: positive/negative risk &lpar;positive risk is “opportunities”&rpar;.
   - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
 <!-- BLOG-POST-LIST:END -->
