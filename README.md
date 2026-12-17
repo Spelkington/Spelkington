@@ -16,18 +16,18 @@ I'm Spencer — welcome to the page!
 I try to make a habit of publishing interesting/helpful notes from my Obsidian vault. If you read one and want to chat more about it, [reach out!](https://blog.chaoticgood.computer/contact)
 
 <!-- BLOG-POST-LIST:START -->
-- **[AI cyberattacks will be good for software engineers](https://blog.chaoticgood.computer/content/annotations/highlights/seangoedecke.com/AI-cyberattacks-will-be-good-for-software-engineers)**: &lpar;2 min read&rpar;
-  - **Tags**: [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#ai`](https://blog.chaoticgood.computer/tags/ai/), [`#web`](https://blog.chaoticgood.computer/tags/web/), [`#fragments`](https://blog.chaoticgood.computer/tags/fragments/)
+- **[Is AI a Silver Bullet?](https://blog.chaoticgood.computer/content/no-silver-bullet-1986)**: A set of annotations on the seminal computation and project management paper, No Silver Bullet, by Frederick Brooks &lpar;1986&rpar;
+  - **Tags**: [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#ai`](https://blog.chaoticgood.computer/tags/ai/), [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#papers`](https://blog.chaoticgood.computer/tags/papers/)
 
-- **[PMI ACP: Continuous Improvements](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-43-472_Agile_U5L1M5)**: Cycle time: time started to time ended for a task. Lead time: time requested to time delivered.
-  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
+- **[The Wild Web](https://blog.chaoticgood.computer/content/notes/the-wild-web)**: Come with me and explore an invisible social network: IndieWeb, where the cowboy can-do attitude of Web 1.0 is alive and a-thrivin&#39;.
+  - **Tags**: [`#site`](https://blog.chaoticgood.computer/tags/site/), [`#data`](https://blog.chaoticgood.computer/tags/data/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/), [`#flowthru`](https://blog.chaoticgood.computer/tags/flowthru/)
 
-- **[PMI ACP: Feedback &amp; Demos](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-22-09_Agile_U5L1M1)**: Don’t expect the customer to know what they need. Frequent iteration is required in order to course correct, rather than locking in bad answers &amp; re-doing them.
-  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
+- **[You can pry my dashes from my cold, dead hands](https://blog.chaoticgood.computer/content/notes/dashes)**: A bit of self-reflection on dashes in my writing to decide if LLMs have rotted my brain, or if my brain was already beyond saving from the start.
+  - **Tags**: [`#data`](https://blog.chaoticgood.computer/tags/data/), [`#notes`](https://blog.chaoticgood.computer/tags/notes/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/)
 
-- **[PMI ACP: Identifying Waste &amp; Bottlenecks](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-43-472_Agile_U5L1M4)**: Value-added time: time during a process where necessary and useful work is being undertaken
-  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
+- **[Math is Dead, and Pickles are Small](https://blog.chaoticgood.computer/content/dead-math)**: To understand why OpenAI completely upended the world of mathematics with its proof that Navier-Stokes is not smooth in three dimensions, you must first understand that cucumbers of any size can be properly pickled.
+  - **Tags**: [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#ai`](https://blog.chaoticgood.computer/tags/ai/), [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#essays`](https://blog.chaoticgood.computer/tags/essays/)
 
-- **[PMI ACP: Impediments &amp; Risk](https://blog.chaoticgood.computer/content/notes/scratch/2026-12-09_13-41-29_Agile_U5L1M3)**: positive/negative risk &lpar;positive risk is “opportunities”&rpar;.
-  - **Tags**: [`#management`](https://blog.chaoticgood.computer/tags/management/), [`#engineering`](https://blog.chaoticgood.computer/tags/engineering/), [`#agile-cert`](https://blog.chaoticgood.computer/tags/agile-cert/), [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/)
+- **[The Season of Stamps](https://blog.chaoticgood.computer/content/season-of-stamps)**: The kickoff post for my Season of Stamps: exploring new places, meeting new people, and putting the final stamp of approval on a back catalog of projects worth publishing.
+  - **Tags**: [`#stamps`](https://blog.chaoticgood.computer/tags/stamps/), [`#notes`](https://blog.chaoticgood.computer/tags/notes/), [`#seasons`](https://blog.chaoticgood.computer/tags/seasons/), [`#horticulture`](https://blog.chaoticgood.computer/tags/horticulture/)
 <!-- BLOG-POST-LIST:END -->
